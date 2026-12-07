@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+
+# Generated local verification and machine state
+*.log
+docs/**/*.json
+docs/*.json
+docs/**/*.png
+docs/*.png

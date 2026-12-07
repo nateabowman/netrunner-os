@@ -1,0 +1,18 @@
+Window.SetBackgroundTopColor(0.067, 0.067, 0.086);
+Window.SetBackgroundBottomColor(0.067, 0.067, 0.086);
+logo = Image.Text("NETRUNNER / SYSTEM INITIALIZATION", 0.94, 0.93, 0.92);
+logo_sprite = Sprite(logo);
+logo_sprite.SetX(Window.GetWidth() / 2 - logo.GetWidth() / 2);
+logo_sprite.SetY(Window.GetHeight() / 2 - 40);
+fun progress_callback(duration, progress) {
+    label = Image.Text("STARTING  " + Math.Int(progress * 100) + "%", 1, 0.33, 0.37);
+    progress_sprite = Sprite(label);
+    progress_sprite.SetX(Window.GetWidth() / 2 - label.GetWidth() / 2);
+    progress_sprite.SetY(Window.GetHeight() / 2 + 16);
+}
+Plymouth.SetBootProgressFunction(progress_callback);
+fun message_callback(message) {
+    status = Sprite(Image.Text(message, 0.86, 0.86, 0.86));
+    status.SetX(32); status.SetY(Window.GetHeight() - 64);
+}
+Plymouth.SetDisplayMessageFunction(message_callback);

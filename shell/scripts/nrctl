@@ -1,0 +1,13 @@
+#!/usr/bin/env bash
+set -euo pipefail
+shell="$(dirname "$(dirname "$(readlink -f "$0")")")"
+case "${1:-}" in
+    start) exec qs -p "$shell" -n -d ;;
+    stop) exec qs -p "$shell" kill ;;
+    scanner|quickhacks|overview|dashboard|control|notifications|settings|session) exec qs -p "$shell" ipc call netrunner toggle "$1" ;;
+    close|lock|state) exec qs -p "$shell" ipc call netrunner "$1" ;;
+    work) case "${2:-}" in on) v=true;; off) v=false;; *) echo 'Usage: nrctl work on|off' >&2;exit 2;; esac;exec qs -p "$shell" ipc call netrunner work "$v" ;;
+    action) exec qs -p "$shell" ipc call netrunner action "${2:?action ID required}" ;;
+    media) exec qs -p "$shell" ipc call netrunner media "${2:-toggle}" ;;
+    *) echo 'nrctl start|stop|scanner|quickhacks|overview|dashboard|control|notifications|settings|lock|session|work on|off|state|action ID|media' >&2;exit 2 ;;
+esac

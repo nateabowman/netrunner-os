@@ -1,0 +1,356 @@
+{
+  "repository": "https://github.com/nateabowman/overwatch-shell",
+  "revision": "2ddc191f77210372d5e82d5af6aa6a7e295bd839",
+  "working_tree": "dirty; file hashes record copied local versions",
+  "files": [
+    {
+      "source": "shell/core/Backdrop.qml",
+      "sha256": "b7d565258de55b4d69d8685e4c5db2b046756c6f68695c4d9b829be35732e801",
+      "retained": true,
+      "sourceMatchesCopySnapshotNow": true
+    },
+    {
+      "source": "shell/core/Chamfer.qml",
+      "sha256": "eb5f9881b00723ebcc4e2f3bfeee4f5604de083102d72562aa8a77c01a4ef24a",
+      "retained": true,
+      "sourceMatchesCopySnapshotNow": true
+    },
+    {
+      "source": "shell/core/Chip.qml",
+      "sha256": "0154b8ad25318bd5546d366baf2e60c193a3ae13433e5b737183d4b3897f21ed",
+      "retained": true,
+      "sourceMatchesCopySnapshotNow": false
+    },
+    {
+      "source": "shell/core/DecodeText.qml",
+      "sha256": "83bdea03dcc150c90107fbcda3638c353c5a6ddf32ba9519fde92d22a8cbcfbb",
+      "retained": true,
+      "sourceMatchesCopySnapshotNow": true
+    },
+    {
+      "source": "shell/core/Emblem.qml",
+      "sha256": "b430cf5ca9e22caf8657dc83a9b75c449f55610654889eddebdf31c4694e724b",
+      "retained": true,
+      "sourceMatchesCopySnapshotNow": false
+    },
+    {
+      "source": "shell/core/Label.qml",
+      "sha256": "cf0eaf30d070d3acaf29ab96317381a55f0dcc9c7888ee3d1e8858484af31080",
+      "retained": true,
+      "sourceMatchesCopySnapshotNow": true
+    },
+    {
+      "source": "shell/core/Slider.qml",
+      "sha256": "d46183e99d2c18011ed27a64c356c0800dad89097d5a00f7592520d5a43f3444",
+      "retained": true,
+      "sourceMatchesCopySnapshotNow": true
+    },
+    {
+      "source": "shell/core/StaticBurst.qml",
+      "sha256": "19428fba96de5aa9f2e4e56e0f47bf294ae96221754fb72f8d5c31f169c6d06e",
+      "retained": true,
+      "sourceMatchesCopySnapshotNow": true
+    },
+    {
+      "source": "shell/core/Theme.qml",
+      "sha256": "d19f8a54efa86b39c7af65b00c8f6fb1490f8e978b63894fb7db2dc56ac218ae",
+      "retained": true,
+      "sourceMatchesCopySnapshotNow": true
+    },
+    {
+      "source": "shell/core/PanelLifecycle.qml",
+      "sha256": "dd7ea9d81c79fa23e5f959e86d5494f48e1b06946e5396f487fa05a7ff18b5a0",
+      "retained": true,
+      "sourceMatchesCopySnapshotNow": true
+    },
+    {
+      "source": "shell/core/Button.qml",
+      "sha256": "ce9f5653fccf2b8f62e27c02811aedc02a4e28fd4c5a644c0174a5dbd94dffda",
+      "retained": true,
+      "sourceMatchesCopySnapshotNow": true
+    },
+    {
+      "source": "shell/core/Field.qml",
+      "sha256": "62e81ae9a5a08e4b0e5a9e30037a102e39aba2a637f33d5d6c8d8a273d72dc7e",
+      "retained": true,
+      "sourceMatchesCopySnapshotNow": true
+    },
+    {
+      "source": "shell/core/StatusView.qml",
+      "sha256": "e2d4082a307a91cadfba4e4d2fee0f5d688f83298f22d9d17ffffb0573b89936",
+      "retained": true,
+      "sourceMatchesCopySnapshotNow": true
+    },
+    {
+      "source": "shell/services/Assets.qml",
+      "sha256": "22f1b09920a47b7b03ff3cc78f37a25be95c20c3ab56196b3eb906a3555e9222",
+      "retained": true,
+      "sourceMatchesCopySnapshotNow": true
+    },
+    {
+      "source": "shell/services/Idle.qml",
+      "sha256": "e72a5e8cc0856760dc318cc016e455993087566bdce346f8d4276aef1bfcee75",
+      "retained": true,
+      "sourceMatchesCopySnapshotNow": false
+    },
+    {
+      "source": "shell/services/Net.qml",
+      "sha256": "25201b0ba6bb9e3033227469aff866d4af7d39c7d7c44db55042fc10007b1254",
+      "retained": false,
+      "sourceMatchesCopySnapshotNow": true
+    },
+    {
+      "source": "shell/services/Notifs.qml",
+      "sha256": "d4b36eb0d91b3ff33f8a5f0582dbbd88c5cec03ab02345467a9ca374fb837121",
+      "retained": true,
+      "sourceMatchesCopySnapshotNow": false
+    },
+    {
+      "source": "shell/services/Radio.qml",
+      "sha256": "300804421440ee75ba205801b857449d28b112a684ef36d73a1cdf85096c05ee",
+      "retained": false,
+      "sourceMatchesCopySnapshotNow": false
+    },
+    {
+      "source": "shell/services/Shell.qml",
+      "sha256": "6e532d3c6e61eb2e69a03347a992e56d90e6ccdefc60cfc95437d4dd27295354",
+      "retained": true,
+      "sourceMatchesCopySnapshotNow": false
+    },
+    {
+      "source": "shell/services/Sounds.qml",
+      "sha256": "3db963e9de81546d84be614bd997554eb7867a45f1d59e900fe91abe2f50f2f0",
+      "retained": true,
+      "sourceMatchesCopySnapshotNow": true
+    },
+    {
+      "source": "shell/services/Sys.qml",
+      "sha256": "12fb5de09f7fae5f7bb8d4051f3106025224343d0341ec948b0ec31b87250764",
+      "retained": true,
+      "sourceMatchesCopySnapshotNow": false
+    },
+    {
+      "source": "shell/services/Windows.qml",
+      "sha256": "16ba3f003652ab722abec4bee6b69268f72f42db77494440dd1d3e40a21c86ca",
+      "retained": true,
+      "sourceMatchesCopySnapshotNow": false
+    },
+    {
+      "source": "shell/services/Preferences.qml",
+      "sha256": "19d9bd2673952da37edc1631972bdc2560920283a703f49dadd19cb1aff99bc8",
+      "retained": true,
+      "sourceMatchesCopySnapshotNow": false
+    },
+    {
+      "source": "shell/services/WindowModel.js",
+      "sha256": "b3b40f55ae4a38ead1b1316821202af044687b3a19f94a1983eee74c0fb236b6",
+      "retained": true,
+      "sourceMatchesCopySnapshotNow": false
+    },
+    {
+      "source": "shell/services/Calculator.js",
+      "sha256": "e32235857c1733305330e9f744923eb006c416a1cc1e241b338917670b7bcfee",
+      "retained": true,
+      "sourceMatchesCopySnapshotNow": false
+    },
+    {
+      "source": "shell/services/Search.qml",
+      "sha256": "a2de3a426ec27ee6b884022a0f7981a2c13df9a165ea1faaaf44a5d0f7febdc7",
+      "retained": true,
+      "sourceMatchesCopySnapshotNow": true
+    },
+    {
+      "source": "shell/services/Clipboard.qml",
+      "sha256": "65f598623813c7412ce74bd6db851f7a14e61b8beec2d795fa41dda3ceee73d3",
+      "retained": false,
+      "sourceMatchesCopySnapshotNow": true
+    },
+    {
+      "source": "shell/services/Emoji.qml",
+      "sha256": "608e35f0b562db3dcbcc1e4b1164b8352139737470b2d8a68220bf068b8fc5fb",
+      "retained": false,
+      "sourceMatchesCopySnapshotNow": true
+    },
+    {
+      "source": "shell/services/Operations.qml",
+      "sha256": "879dec4e9622f886c5ce7dc6fef9e53bb084b81a3afbed12664636c8fe800d29",
+      "retained": true,
+      "sourceMatchesCopySnapshotNow": true
+    },
+    {
+      "source": "shell/services/Network.qml",
+      "sha256": "fb35305b258dc4fa5a5bef4d5a56741c9b204e9b8e78bb4e2b97a7f6428374f5",
+      "retained": true,
+      "sourceMatchesCopySnapshotNow": true
+    },
+    {
+      "source": "shell/services/BluetoothService.qml",
+      "sha256": "ed2ccd9a3cd013751b95ee2db9548a1c9a16b7f8453770cbd302b1b7363a46a3",
+      "retained": true,
+      "sourceMatchesCopySnapshotNow": true
+    },
+    {
+      "source": "shell/services/Audio.qml",
+      "sha256": "5d2c3a9b4448f5c24a9c073157e450f6fbf66621a8961ac4cf16b858ec32d8c8",
+      "retained": true,
+      "sourceMatchesCopySnapshotNow": true
+    },
+    {
+      "source": "shell/services/Power.qml",
+      "sha256": "3cd0e3f61706c72a5ec13bf3c5382c2d2c60fa72efc463d85174be85ecbaf156",
+      "retained": true,
+      "sourceMatchesCopySnapshotNow": true
+    },
+    {
+      "source": "shell/services/WindowGroups.js",
+      "sha256": "7e017d3e5e24901f45adfb842bd2813e8db8c4f4b7a702956a891206a552215c",
+      "retained": true,
+      "sourceMatchesCopySnapshotNow": true
+    },
+    {
+      "source": "shell/services/Recording.qml",
+      "sha256": "d10873ef5da0559022f3427aa62a493141befc892ff40138ad0b9e7760753821",
+      "retained": false,
+      "sourceMatchesCopySnapshotNow": false
+    },
+    {
+      "source": "shell/services/Displays.qml",
+      "sha256": "43d5fcc1cfd433510f3148663cb0bd8ae7f5e81f0508a4fec648ff6f693c8d27",
+      "retained": false,
+      "sourceMatchesCopySnapshotNow": true
+    },
+    {
+      "source": "shell/services/WorldClocks.qml",
+      "sha256": "56694a57ee4e5c9c2bf5be995ef000ebdbba2b7b024ce5ee9207d39b7684f011",
+      "retained": false,
+      "sourceMatchesCopySnapshotNow": true
+    },
+    {
+      "source": "shell/services/Shortcuts.qml",
+      "sha256": "af661052cc4dac93af980d10a62ffc0b4a8e88bc071f89312c7445dbb65de302",
+      "retained": false,
+      "sourceMatchesCopySnapshotNow": true
+    },
+    {
+      "source": "shell/panels/Control.qml",
+      "sha256": "9ae1ce15758f6d9592de5f1fa70c76fae5de1ad6bcc8ac77e83273a2cd9cf387",
+      "retained": true,
+      "sourceMatchesCopySnapshotNow": false
+    },
+    {
+      "source": "shell/panels/NotifCard.qml",
+      "sha256": "5dac55638155504c0a7aa7d6985d1caef5383307387505d54c2d73c0d963245f",
+      "retained": true,
+      "sourceMatchesCopySnapshotNow": false
+    },
+    {
+      "source": "shell/panels/NotifHistory.qml",
+      "sha256": "5f473784fbcfeefc107566d8d8cef93560b1d39802b912aff86bffa96bef48b5",
+      "retained": true,
+      "sourceMatchesCopySnapshotNow": false
+    },
+    {
+      "source": "shell/panels/NotifPopups.qml",
+      "sha256": "97523f714b4b645d8327dc5cf6fe547dab7bdd3aaaa85bdb90da524e0e3e02e7",
+      "retained": true,
+      "sourceMatchesCopySnapshotNow": false
+    },
+    {
+      "source": "shell/panels/Osd.qml",
+      "sha256": "36efba591cc5487d9d0334df06fa7c8a7030825332e04c5fdb9fc46e76a45cc7",
+      "retained": true,
+      "sourceMatchesCopySnapshotNow": true
+    },
+    {
+      "source": "shell/panels/Snap.qml",
+      "sha256": "aac07f40b9d36811d39fedd653af04cdd4f165f72f595c37b4cfd163238d8c40",
+      "retained": true,
+      "sourceMatchesCopySnapshotNow": true
+    },
+    {
+      "source": "shell/panels/WindowMenu.qml",
+      "sha256": "90850f3d031b3460723f0b18527e09c4407fe11d783bb093d9b0f7e6ca5c4fc0",
+      "retained": true,
+      "sourceMatchesCopySnapshotNow": true
+    },
+    {
+      "source": "shell/scripts/preferences.py",
+      "sha256": "90f5f8ee4f98446dacfebdb45f777b5ad3706dff456ca5b7713f67a1989aef9f",
+      "retained": true,
+      "sourceMatchesCopySnapshotNow": false
+    },
+    {
+      "source": "shell/scripts/network.py",
+      "sha256": "f1a62eb6caf2bbce4ef483d722df7e4b2bbc61e77780843af9523ccb56fd3865",
+      "retained": true,
+      "sourceMatchesCopySnapshotNow": true
+    },
+    {
+      "source": "shell/scripts/power-read.py",
+      "sha256": "fb2c3f5e8d6408d0ba184bb76682a3a3d2f10b396028b243c9c5854ee2c8aef6",
+      "retained": true,
+      "sourceMatchesCopySnapshotNow": true
+    },
+    {
+      "source": "shell/scripts/window-ops.py",
+      "sha256": "9d49af3c9495f486e3fd6ba3de99262a40147e8415a5b5b14313d79d1b092443",
+      "retained": true,
+      "sourceMatchesCopySnapshotNow": true
+    },
+    {
+      "source": "shell/scripts/displays.py",
+      "sha256": "f7c57e550ad4a29e299cd40920ae99b64dd8c4a9c02d9cf8b703912bae2a76ac",
+      "retained": false,
+      "sourceMatchesCopySnapshotNow": true
+    },
+    {
+      "source": "shell/scripts/recording.py",
+      "sha256": "bc03ce728dcd6d43da629b0e48a2373a908cb15b09a8f38b55a28145601eb253",
+      "retained": false,
+      "sourceMatchesCopySnapshotNow": true
+    },
+    {
+      "source": "shell/scripts/world-clocks.py",
+      "sha256": "13c4595920282b59bf7c1bb5af4baf6b7958f83f6095ad92d3a80b3cec524658",
+      "retained": false,
+      "sourceMatchesCopySnapshotNow": true
+    },
+    {
+      "source": "shell/scripts/clipboard.py",
+      "sha256": "65af02f949aedbac81619e878f8557d15c0ed8d271cba9cab08cfb28a01d6d51",
+      "retained": false,
+      "sourceMatchesCopySnapshotNow": false
+    },
+    {
+      "source": "shell/scripts/file-search.py",
+      "sha256": "fddf51fb14866f487e10ccccd14652cdcd5c3d3d1715b8f7046e67e4e475ac11",
+      "retained": false,
+      "sourceMatchesCopySnapshotNow": false
+    },
+    {
+      "source": "shell/scripts/sysmon.sh",
+      "sha256": "9d99873f49d0c0b585cca51d5f5604c964b0aac03f4de87c64895ac7acdee80b",
+      "retained": false,
+      "sourceMatchesCopySnapshotNow": false
+    },
+    {
+      "source": "shell/scripts/sysdetail.sh",
+      "sha256": "97c2940aa5abb5be627b810fdf373c26ff5877b309ca9a5564410fdc97e4870d",
+      "retained": false,
+      "sourceMatchesCopySnapshotNow": false
+    },
+    {
+      "source": "shell/scripts/owwin",
+      "sha256": "956acad4946833b6771944be988416a0f8a040c6964ddff1de33e2edd1b8b522",
+      "retained": true,
+      "sourceMatchesCopySnapshotNow": true
+    },
+    {
+      "source": "magi/scripts/telemetry.py",
+      "sha256": "fb442a8a687f60ea66e5c9750c015eec862e070864bd80fa0965accfec393310",
+      "destination": "shell/scripts/telemetry.py",
+      "retained": true
+    }
+  ],
+  "note": "Hashes retain the initial copy snapshot. Some upstream files changed externally during this task; NETRUNNER does not track or depend on those changes."
+}

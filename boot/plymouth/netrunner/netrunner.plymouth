@@ -1,0 +1,7 @@
+[Plymouth Theme]
+Name=NETRUNNER
+Description=Original NETRUNNER startup display
+ModuleName=script
+[script]
+ImageDir=/usr/share/plymouth/themes/netrunner
+ScriptFile=/usr/share/plymouth/themes/netrunner/netrunner.script
